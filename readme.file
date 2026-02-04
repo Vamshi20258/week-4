@@ -1,0 +1,9 @@
+Server runs on port 8080
+GET: http://localhost:8080/users
+POST: http://localhost:8080/users
+{
+"name":"vamshi",
+"email":"vamshi12@gmail.com"
+}
+
+Backend db name: week4_db
